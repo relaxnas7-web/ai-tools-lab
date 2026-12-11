@@ -11,14 +11,14 @@ python -m http.server 8000
 
 Then visit http://localhost:8000.
 
-## Deploy to Vercel
-1. Create a GitHub repository and upload the contents of this folder.
-2. In Vercel, choose **Add New → Project** and import that repository.
-3. Framework preset: **Other**. Build command: leave empty. Output directory: `.`.
-4. Deploy. Vercel will assign a free `*.vercel.app` address.
+## Deploy / update the static site
+The site has no build step. Upload the contents of this folder to the GitHub repository connected to your static hosting deployment. Commit and push the changes; the hosting service should publish the updated files automatically.
+
+Current public URL configured for canonical metadata and the sitemap:
+`https://ai-tools-lab.relaxnas7.workers.dev`
 
 ## Before launch — required owner edits
-- Replace `https://YOUR-DOMAIN.vercel.app` in `index.html`, `robots.txt` and `sitemap.xml` with the actual Vercel URL.
+- If you later connect a custom domain, update the canonical URL in `index.html`, plus the URLs in `robots.txt` and `sitemap.xml`.
 - Replace the placeholder contact details in `contact.html`.
 - Complete `privacy.html` based on the actual analytics, cookies, forms and services you enable.
 - Verify AdCreative.ai's current trial terms, pricing, product features and affiliate terms directly with the provider.
@@ -34,3 +34,7 @@ It is marked `rel="sponsored nofollow noopener"` on outbound links. Confirm that
 
 ## Notes
 This is a static first version. It intentionally avoids fabricated ratings, pricing, testimonials, product screenshots or performance claims. The AdCreative.ai page is labelled as an introductory overview, not a hands-on review.
+
+
+## AdCreative.ai visual assets
+Official feature visuals and promotional examples are stored in `assets/adcreative/` and used on the homepage and AdCreative.ai overview page.
